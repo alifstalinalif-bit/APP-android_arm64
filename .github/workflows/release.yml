@@ -18,7 +18,7 @@ jobs:
       - name: Checkout Blender-android_arm64 (headers for includes)
         uses: actions/checkout@v4
         with:
-          repository: dexapex377-coder/Blender-android_arm64
+          repository: alifstalinalif-bit/Blender-android_arm64
           ref: blender-v3.6-release
           path: Blender-android_arm64
           fetch-depth: 1
@@ -76,7 +76,7 @@ jobs:
           name: blender-android-arm64-static-libs
           repository: dexapex377-coder/Blender-android_arm64
           run-id: ${{ steps.get-run.outputs.run_id }}
-          github-token: ${{ secrets.GH_PAT }}
+          github-token: ${{ github.token }}
           path: /tmp/blender-libs
 
       - name: Clean old Blender .a files from APP repo
